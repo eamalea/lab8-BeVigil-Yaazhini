@@ -1,0 +1,10 @@
+Date: [Date]
+Analyste: [Prénom Nom]
+Cible: [Nom de l'application ou du domaine]
+Artefact: [Nom du fichier APK ou liste des domaines]
+Provenance: [Enseignant / Projet de cours]
+Hash: [À remplir si APK]
+Versions outils:
+  - BeVigil: 2.1.0
+  - Yaazhini: 1.3.2
+Environnement: Windows [Version]
